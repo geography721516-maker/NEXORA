@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Attendance — Teacher Login</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <div class="card">
+      <h1>Teacher Login</h1>
+
+      <label for="teacherSelect" class="label">Select your name</label>
+      <select id="teacherSelect" class="input">
+        <option value="">-- No teacher signed up yet --</option>
+      </select>
+
+      <label for="loginPwd" class="label">Password</label>
+      <input id="loginPwd" type="password" class="input" placeholder="Enter password" />
+
+      <div class="row">
+        <button id="loginBtn" class="btn">Login</button>
+        <button id="openSignup" class="btn alt">Don't have an account? Signup</button>
+      </div>
+
+      <p id="loginMsg" class="msg"></p>
+      <small class="note">Note: Signup will only succeed if Name and Unique ID match the approved list.</small>
+    </div>
+  </main>
+
+  <!-- Signup Modal -->
+  <div id="signupModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button id="closeModal" class="close">&times;</button>
+      <h2>Teacher Signup</h2>
+
+      <label class="label">Enter Name</label>
+      <input id="s_name" class="input" placeholder="e.g. Arunita Das" />
+
+      <label class="label">Enter Subject</label>
+      <select id="s_subject" class="input">
+        <option value="">-- Select subject --</option>
+        <option value="Mathematics">Mathematics</option>
+        <option value="Architecture">Architecture</option>
+        <option value="Problem solving">Problem solving</option>
+        <option value="C lab">C lab</option>
+      </select>
+
+      <label class="label">Enter Unique ID</label>
+      <input id="s_uid" class="input" placeholder="e.g. Arunita Das - #193@96" />
+
+      <label class="label">Enter Password</label>
+      <input id="s_pwd" type="password" class="input" placeholder="Create a password" />
+
+      <div class="row">
+        <button id="signupBtn" class="btn">Sign up</button>
+        <button id="cancelSignup" class="btn alt">Cancel</button>
+      </div>
+
+      <p id="signupMsg" class="msg"></p>
+
+      <div id="successBox" class="successBox hidden">
+        <p>Sign up successful ✅</p>
+        <button id="goToLogin" class="btn">Go to login</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
